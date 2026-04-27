@@ -1,0 +1,195 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:softhsm:softhsm:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "cppunit-devel",
+      "gcc-c++",
+      "libtool",
+      "make",
+      "openssl-devel",
+      "p11-kit-devel",
+      "pkgconfig",
+      "sqlite-devel"
+    ],
+    "Requires": [
+      "openssl-devel",
+      "openssl-libs",
+      "p11-kit",
+      "softhsm(x86-64) = 2.6.1-1",
+      "sqlite-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/softhsm@2.6.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "724c80ceeb819767ef847c0160da09f76c2fea6b0fd7ca0ded018b88b1a58fde",
+  "metadata_format": 2,
+  "package_dir": "softhsm",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/softhsm.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "softhsm-2.6.1.tar.gz",
+        "gost12": "2a68e2fd9ecb7dc4b1802af6955d82e4eb45c141dd675b9244471c1bf10841f8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "softhsm-2.6.1.tar.gz",
+        "remote_url": null,
+        "sha256": "e3daff28b164611b1f080401d4d70edd0944f692385a7ef75eba5ce056c8c9ca",
+        "size": 504229,
+        "token": "softhsm-2.6.1.tar.gz",
+        "wanted": "softhsm-2.6.1.tar.gz"
+      },
+      {
+        "dst_name": "softhsm-sysusers.conf",
+        "gost12": "2f4a8e09d51383307c7f9c5688e62cc58c6a69dcb303ef83d239bf896c7cf1a3",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "softhsm-sysusers.conf",
+        "remote_url": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-sysusers.conf",
+        "sha256": "178c9aa5bf4cae5d41ac7c6e22b7154f564a5b00bd83ed8e8aa904f9920f6776",
+        "size": 36,
+        "token": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-sysusers.conf",
+        "wanted": "softhsm-sysusers.conf"
+      },
+      {
+        "dst_name": "softhsm-2.6.1-rh1831086-exit.patch",
+        "gost12": "cd8f263f9048d702fe536fafaa887d55e974140667ae9d45a05fd164d313fd2b",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "softhsm-2.6.1-rh1831086-exit.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-2.6.1-rh1831086-exit.patch",
+        "sha256": "163338a73ab1bcc475e07b96f054d3c8f67ac9d2637b8f74ddaa97aa6b4171e1",
+        "size": 1948,
+        "token": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-2.6.1-rh1831086-exit.patch",
+        "wanted": "softhsm-2.6.1-rh1831086-exit.patch"
+      },
+      {
+        "dst_name": "softhsm-openssl3-tests.patch",
+        "gost12": "d30a4aedfa9293bd2dc4bbbb991c603ea5ac6ce72be1f251a2ef2605ae9fde80",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "softhsm-openssl3-tests.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-openssl3-tests.patch",
+        "sha256": "d97f51e8d41e8bf0ef2ee3959be746d0349e8e1c0130ddaf3d905c23f8e43230",
+        "size": 38035,
+        "token": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-openssl3-tests.patch",
+        "wanted": "softhsm-openssl3-tests.patch"
+      },
+      {
+        "dst_name": "softhsm-2.6.1-uninitialized.patch",
+        "gost12": "ad52d985e159de9e56cd6d32512e7a5cc047723e3aa29cfba303d9570150c8d6",
+        "index": 3,
+        "kind": "Patch",
+        "pool_path": "softhsm-2.6.1-uninitialized.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-2.6.1-uninitialized.patch",
+        "sha256": "519955ca1abae13ff69371d62a539a67a263422ba004f05e38b20d56c8497c1a",
+        "size": 390,
+        "token": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-2.6.1-uninitialized.patch",
+        "wanted": "softhsm-2.6.1-uninitialized.patch"
+      },
+      {
+        "dst_name": "softhsm-prevent-global-deleted-objects-access.patch",
+        "gost12": "bc2368173156633494d487b6a21d1760cec748cd083eda4f09bf6fc8b17f2075",
+        "index": 4,
+        "kind": "Patch",
+        "pool_path": "softhsm-prevent-global-deleted-objects-access.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-prevent-global-deleted-objects-access.patch",
+        "sha256": "aa464ca1b991289dde59af4a6048e5dfe088a10b3312c4c1c5404723a4d46939",
+        "size": 19351,
+        "token": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-prevent-global-deleted-objects-access.patch",
+        "wanted": "softhsm-prevent-global-deleted-objects-access.patch"
+      },
+      {
+        "dst_name": "softhsm-disable-usage-of-openssl-engines.patch",
+        "gost12": "80379eca72f730b2231f0dc4dc17ddcdb186937194d25381e1b9185d7470b601",
+        "index": 5,
+        "kind": "Patch",
+        "pool_path": "softhsm-disable-usage-of-openssl-engines.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-disable-usage-of-openssl-engines.patch",
+        "sha256": "b0edf24e6d7310b1640235ac80b0802116b8f54f2194b5838972a137da5f7641",
+        "size": 2706,
+        "token": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-disable-usage-of-openssl-engines.patch",
+        "wanted": "softhsm-disable-usage-of-openssl-engines.patch"
+      },
+      {
+        "dst_name": "softhsm-rhbz2337819.patch",
+        "gost12": "69d224593e9ae63008627673a42bf98f88e91e1be1f1f8faf46b15fe02c8716b",
+        "index": 6,
+        "kind": "Patch",
+        "pool_path": "softhsm-rhbz2337819.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-rhbz2337819.patch",
+        "sha256": "e00e0caee8c176882dc4d4de14cf6d36323f59747f3428eb7d4c35e600d12b0c",
+        "size": 2073,
+        "token": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-rhbz2337819.patch",
+        "wanted": "softhsm-rhbz2337819.patch"
+      }
+    ],
+    "patches_total": 6,
+    "sources_total": 2,
+    "total": 8
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.6.1-1",
+    "gost12": "7ab195cba25a64a5c09619e56c47e57d8459ed78b51f0a8aa5e446dde52198d3",
+    "license": "BSD-2-Clause",
+    "name_tag": "softhsm",
+    "preprocessed_sha256": "8b622ce345dbdcd753c9c6b23ea8707000ab4d1789b55718dc1172ec2e8727f7",
+    "release": "1",
+    "sha256": "3d71db2edbfe0193285dcc19bcb9eb4c818d3f9114a54a803b152d403696baaf",
+    "summary": "Software version of a PKCS#11 Hardware Security Module",
+    "url": "https://www.opendnssec.org/",
+    "version": "2.6.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "src.fedoraproject.org",
+      "www.opendnssec.org"
+    ]
+  }
+}

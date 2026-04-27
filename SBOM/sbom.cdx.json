@@ -1,0 +1,314 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.opendnssec.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "softhsm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "softhsm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.6.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3d71db2edbfe0193285dcc19bcb9eb4c818d3f9114a54a803b152d403696baaf"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "724c80ceeb819767ef847c0160da09f76c2fea6b0fd7ca0ded018b88b1a58fde"
+        }
+      ],
+      "purl": "pkg:rpm/softhsm@2.6.1-1",
+      "type": "library",
+      "version": "2.6.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e3daff28b164611b1f080401d4d70edd0944f692385a7ef75eba5ce056c8c9ca"
+        }
+      ],
+      "name": "softhsm-2.6.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "softhsm-2.6.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "softhsm-2.6.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "178c9aa5bf4cae5d41ac7c6e22b7154f564a5b00bd83ed8e8aa904f9920f6776"
+        }
+      ],
+      "name": "softhsm-sysusers.conf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-sysusers.conf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "softhsm-sysusers.conf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "163338a73ab1bcc475e07b96f054d3c8f67ac9d2637b8f74ddaa97aa6b4171e1"
+        }
+      ],
+      "name": "softhsm-2.6.1-rh1831086-exit.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-2.6.1-rh1831086-exit.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "softhsm-2.6.1-rh1831086-exit.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d97f51e8d41e8bf0ef2ee3959be746d0349e8e1c0130ddaf3d905c23f8e43230"
+        }
+      ],
+      "name": "softhsm-openssl3-tests.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-openssl3-tests.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "softhsm-openssl3-tests.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "519955ca1abae13ff69371d62a539a67a263422ba004f05e38b20d56c8497c1a"
+        }
+      ],
+      "name": "softhsm-2.6.1-uninitialized.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-2.6.1-uninitialized.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "softhsm-2.6.1-uninitialized.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aa464ca1b991289dde59af4a6048e5dfe088a10b3312c4c1c5404723a4d46939"
+        }
+      ],
+      "name": "softhsm-prevent-global-deleted-objects-access.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-prevent-global-deleted-objects-access.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "softhsm-prevent-global-deleted-objects-access.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b0edf24e6d7310b1640235ac80b0802116b8f54f2194b5838972a137da5f7641"
+        }
+      ],
+      "name": "softhsm-disable-usage-of-openssl-engines.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "5"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-disable-usage-of-openssl-engines.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "softhsm-disable-usage-of-openssl-engines.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e00e0caee8c176882dc4d4de14cf6d36323f59747f3428eb7d4c35e600d12b0c"
+        }
+      ],
+      "name": "softhsm-rhbz2337819.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "6"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/softhsm/raw/rawhide/f/softhsm-rhbz2337819.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "softhsm-rhbz2337819.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.opendnssec.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "softhsm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "softhsm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.6.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3d71db2edbfe0193285dcc19bcb9eb4c818d3f9114a54a803b152d403696baaf"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "724c80ceeb819767ef847c0160da09f76c2fea6b0fd7ca0ded018b88b1a58fde"
+        }
+      ],
+      "purl": "pkg:rpm/softhsm@2.6.1-1",
+      "type": "library",
+      "version": "2.6.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

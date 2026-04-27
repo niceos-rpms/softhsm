@@ -1,0 +1,70 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "softhsm",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.6.1-1",
+        "old": "2.6.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "softhsm",
+        "old": "softhsm"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.6.1",
+        "old": "2.6.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 8,
+      "old_total": 8,
+      "removed": [],
+      "unchanged": [
+        "softhsm-2.6.1-rh1831086-exit.patch",
+        "softhsm-2.6.1-uninitialized.patch",
+        "softhsm-2.6.1.tar.gz",
+        "softhsm-disable-usage-of-openssl-engines.patch",
+        "softhsm-openssl3-tests.patch",
+        "softhsm-prevent-global-deleted-objects-access.patch",
+        "softhsm-rhbz2337819.patch",
+        "softhsm-sysusers.conf"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "3d71db2edbfe0193285dcc19bcb9eb4c818d3f9114a54a803b152d403696baaf",
+      "exists_in_core": true,
+      "new_sha256": "3d71db2edbfe0193285dcc19bcb9eb4c818d3f9114a54a803b152d403696baaf",
+      "old_lock_sha256": "3d71db2edbfe0193285dcc19bcb9eb4c818d3f9114a54a803b152d403696baaf"
+    },
+    "spec_file": "softhsm.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "softhsm",
+  "run_id": "20260427T175349Z"
+}
